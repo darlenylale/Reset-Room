@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fundación Reset Room RD</title>
+  <style>
+    :root{
+      --primary:#6c4ab6;
+      --secondary:#f3e8ff;
+      --dark:#2e2e2e;
+      --light:#ffffff;
+    }
+    *{box-sizing:border-box; margin:0; padding:0; font-family:'Poppins',sans-serif;}
+    body{background:#fafafa; color:var(--dark); line-height:1.6;}
+    header{background:linear-gradient(135deg,var(--primary),#9d7de8); color:white; padding:3rem 2rem; text-align:center;}
+    header img{width:120px; margin-bottom:1rem;}
+    header h1{font-size:2.5rem;}
+    header p{max-width:700px; margin:1rem auto 0; opacity:.95;}
+    section{padding:4rem 2rem; max-width:1100px; margin:auto;}
+    .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:2rem;}
+    .card{background:var(--light); border-radius:20px; padding:2rem; box-shadow:0 10px 30px rgba(0,0,0,.08);}
+    .card h3{color:var(--primary); margin-bottom:.5rem;}
+    .about{background:var(--secondary); border-radius:30px;}
+    .donations{background:linear-gradient(135deg,#fff,#f7f1ff); border-radius:30px;}
+    .don-box{border:2px dashed var(--primary); padding:2rem; border-radius:20px; text-align:center;}
+    .don-box button{margin-top:1rem; padding:.8rem 2rem; border:none; border-radius:30px; background:var(--primary); color:white; font-size:1rem; cursor:pointer;}
+    footer{background:#1f1f1f; color:#ccc; text-align:center; padding:2rem; margin-top:3rem;}
+    footer span{color:#b99aff;}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Fundación Reset Room</h1>
+  <p>Una fundación dominicana comprometida con la restauración emocional, social y humana de quienes más lo necesitan.</p>
+</header>
+
+<section class="about card">
+  <h2>¿Quiénes somos?</h2>
+  <p>
+    La Fundación Reset Room nace en la República Dominicana como un espacio de apoyo, acompañamiento y transformación.
+    Nuestro propósito es brindar herramientas emocionales, orientación y ayuda social a personas y comunidades en
+    situación de vulnerabilidad, promoviendo la salud mental, la esperanza y el crecimiento personal.
+  </p>
+</section>
+
+<section>
+  <div class="grid">
+    <div class="card">
+      <h3>Misión</h3>
+      <p>
+        Acompañar a personas y familias mediante programas de apoyo emocional, educativo y social,
+        fomentando el bienestar integral y la reconstrucción de vidas con dignidad y amor.
+      </p>
+    </div>
+    <div class="card">
+      <h3>Visión</h3>
+      <p>
+        Ser una fundación referente en la República Dominicana por su impacto humano,
+        creando comunidades más sanas, empáticas y resilientes.
+      </p>
+    </div>
+    <div class="card">
+      <h3>Valores</h3>
+      <p>
+        Empatía, respeto, solidaridad, responsabilidad social, transparencia y compromiso con el bienestar humano.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="donations card">
+  <h2 style="text-align:center;">Área de Donaciones</h2>
+  <p style="text-align:center; max-width:700px; margin:1rem auto 2rem;">
+    Tu aporte nos permite seguir transformando vidas. Cada donación es un acto de amor que deja huella.
+  </p>
+  <div class="don-box">
+    <p><strong>Donación simulada</strong></p>
+    <button>Donar ahora</button>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 <span>Fundación Reset Room</span> · República Dominicana</p>
+</footer>
+
+</body>
+</html>
